@@ -22,6 +22,17 @@ public class Claim {
     // Status: SUBMITTED, UNDER_REVIEW, APPROVED, REJECTED
     private String status = "SUBMITTED";
 
+    //documenturl to store the URL of the uploaded document
+    private String documentUrl;
+
+    public String getDocumentUrl() {
+        return documentUrl;
+    }
+
+    public void setDocumentUrl(String documentUrl) {
+        this.documentUrl = documentUrl;
+    }
+
     private Double fraudRiskScore;
 
     @Column(length = 1000)
